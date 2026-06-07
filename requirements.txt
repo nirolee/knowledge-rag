@@ -1,0 +1,4 @@
+sentence-transformers>=5.0
+chromadb>=1.5
+rank_bm25>=0.2
+psycopg2-binary>=2.9
